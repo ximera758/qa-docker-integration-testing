@@ -1,3 +1,17 @@
+## 🔁 Architecture
+    ┌──────────────┐
+    │  PostgreSQL  │
+    └───────▲──────┘
+            │
+    ┌───────┴──────┐
+    │     API      │
+    │   (Flask)    │
+    └───────▲──────┘
+            │
+    ┌───────┴──────┐
+    │    Tests     │
+    │   (PyTest)   │
+    └──────────────┘
 # Docker-based Integration Testing Environment 🚀
 [![Python](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-blue)](https://www.docker.com/)
