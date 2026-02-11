@@ -1,3 +1,7 @@
+# Docker-based Integration Testing Environment 🚀
+[![Python](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-blue)](https://www.docker.com/)
+[![PyTest](https://img.shields.io/badge/PyTest-Testing-green)](https://docs.pytest.org/)
 # Docker-Based Integration Testing Environment
 
 This project demonstrates a containerized integration testing setup using Docker and Docker Compose.
